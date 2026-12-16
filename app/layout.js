@@ -4,6 +4,8 @@ import "./globals.css";
 const display = Fraunces({ subsets: ["latin"], variable: "--display", axes: ["opsz"] });
 const body = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--body" });
 
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#17142B" };
+
 export const metadata = {
   title: "DoDot – tasks and a private diary in one app",
   description:
