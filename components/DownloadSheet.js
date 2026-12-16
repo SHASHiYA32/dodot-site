@@ -9,7 +9,7 @@ function Btn({ href, label }) {
 export default function DownloadSheet({ releases, onClose }) {
   const [latest, ...older] = releases;
   return (
-    <div className="sheet" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+    <div className="sheet" role="dialog" aria-modal="true" aria-labelledby="dl-title" onClick={(e) => e.target === e.currentTarget && onClose()}>
       <button className="x" onClick={onClose} aria-label="Close downloads">Close</button>
       <div className="sheet-in">
         <h2 id="dl-title">Get DoDot</h2>
